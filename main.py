@@ -7,7 +7,7 @@ its owner late. Deterministic, no network, no input.
 
 import os
 
-TEXT = "I tried to wake you, but you flipped me to the cool side — that's a promotion, and nobody clocks out mid-promotion."
+TEXT = "You rehearsed 'sorry, traffic' into my stuffing at 6:52. I kept you late so it wouldn't be a lie."
 
 MAX_CHARS = 160
 
