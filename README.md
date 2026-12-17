@@ -1,12 +1,12 @@
 # The Pillow's Alibi: One Funny Line
 
 One funny line spoken by a pillow defending itself for making its owner
-late. The pillow's alibi: being flipped to the cool side was a
-promotion, and nobody clocks out mid-promotion.
+late. The pillow's alibi: the owner rehearsed a traffic excuse into
+its stuffing, so it kept them late to make the excuse honest.
 
 ## Entry
 
-> I tried to wake you, but you flipped me to the cool side — that's a promotion, and nobody clocks out mid-promotion.
+> You rehearsed 'sorry, traffic' into my stuffing at 6:52. I kept you late so it wouldn't be a lie.
 
 ## Run
 
